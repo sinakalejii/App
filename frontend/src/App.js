@@ -87,6 +87,7 @@ function App() {
             <Route path="/" element={<HomePage />} />
             <Route path="/auth" element={user ? <Navigate to="/dashboard" /> : <AuthPage />} />
             <Route path="/lottery/:id" element={<LotteryDetail />} />
+            <Route path="/lottery/:id/live" element={<LiveDrawing />} />
             <Route path="/about" element={<AboutPage />} />
             <Route path="/terms" element={<TermsPage />} />
             <Route
@@ -97,6 +98,8 @@ function App() {
                     <AdminDashboard />
                   ) : user?.role === 'organizer' ? (
                     <OrganizerDashboard />
+                  ) : user?.role === 'support' ? (
+                    <SupportDashboard />
                   ) : (
                     <UserDashboard />
                   )}

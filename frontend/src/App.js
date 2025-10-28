@@ -14,6 +14,8 @@ import OrganizerDashboard from '@/pages/OrganizerDashboard';
 import LotteryDetail from '@/pages/LotteryDetail';
 import AboutPage from '@/pages/AboutPage';
 import TermsPage from '@/pages/TermsPage';
+import LiveDrawing from '@/pages/LiveDrawing';
+import SupportDashboard from '@/pages/SupportDashboard';
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
